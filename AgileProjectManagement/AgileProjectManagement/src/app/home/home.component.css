@@ -1,0 +1,38 @@
+/* Reset default margin and padding */
+body, h2 {
+  margin: 0;
+  padding: 0;
+}
+
+/* Style the container */
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 100vh;
+  background-color: #f5f5f5;
+}
+
+/* Style the flex items */
+.flex-item {
+  flex: 1;
+  max-width: 250px;
+  height: 200px;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* Change background color on hover */
+.flex-item:hover {
+  background-color: #639FAB;
+  color: #fff;
+}
+a {
+  text-decoration: none;
+}

@@ -1,0 +1,64 @@
+.user-stories-form {
+  width: 400px;
+  margin: 10% auto 0% auto;
+  /* margin-top: 10%; */
+  padding: 20px;
+  background-color: #e3ebf3;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  animation: fadeIn 0.5s ease-in-out;
+
+}
+
+.user-stories-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.user-stories-form .form-group {
+  margin-bottom: 15px;
+}
+
+.user-stories-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #000;
+}
+
+.user-stories-form input[type="text"],
+.user-stories-form input[type="date"],
+.user-stories-form input[type="number"],
+.user-stories-form input[type="select"],
+.user-stories-form textarea,
+.user-stories-form select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.user-stories-form button[type="submit"] {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.user-stories-form button[type="submit"]:hover {
+  background-color: #084a75;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+</head>
+<body>
+  <div class="user-story-details">
+    <h2>User Story Details</h2>
+  
+    <div>
+      <p><strong>ID:</strong> {{ userStory.id }}</p>
+      <p><strong>Title:</strong> {{ userStory.title }}</p>
+      <p><strong>Description:</strong> {{ userStory.userStoriesDetail}}</p>
+      <p><strong>Status:</strong> {{ userStory.status }}</p>
+      <p><strong>Created On:</strong> {{ userStory.createdOnDate }}</p>
+      <p><strong>Priority:</strong> {{ userStory.priority }}</p>
+      
+      <p><strong>Completion Date:</strong> {{ userStory.doneOnDate }}</p>
+      <p><strong>StoryPoint:</strong> {{ userStory.storyPoints }}</p>
+    </div>
+  
+    <button (click)="updateStatus()">Update Status</button>
+</div>
+</body>
+</html>

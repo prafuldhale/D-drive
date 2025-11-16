@@ -1,0 +1,40 @@
+.user-story-details {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f7f7f7;
+    max-width: 500px;
+    margin: 0 auto;
+    margin-top: 4%;
+}
+
+.user-story-details h2 {
+    color: #333;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.user-story-details strong {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.user-story-details p {
+    margin-bottom: 10px;
+}
+
+.user-story-details button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.user-story-details button:hover {
+    background-color: #0056b3;
+}

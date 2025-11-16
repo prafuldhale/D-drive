@@ -1,0 +1,52 @@
+<form class="user-stories-form" (submit)="onSubmit()" ngNativeValidate>
+    <h2>Create User Story</h2>
+    <div class="form-group">
+      <label for="title">Title:</label>
+      <input type="text" id="title" name="title" [minLength]="10" maxlength="100" [(ngModel)]="userStoryData.title" >
+    </div>
+    <div class="form-group">
+      <label for="userStoriesDetail">User Stories Detail:</label>
+      <textarea id="userStoriesDetail" name="userStoriesDetail" required [(ngModel)]="userStoryData.userStoriesDetail" [minLength]="50" [maxLength]="1000"></textarea>
+    </div>
+    <div class="form-group">
+      <label for="acceptanceCriteria">Acceptance Criteria:</label>
+      <textarea id="acceptanceCriteria" name="acceptanceCriteria" required [(ngModel)]="userStoryData.acceptanceCriteria" [minlength]="50" [maxlength]="1000"></textarea>
+    </div>
+    <div class="form-group">
+      <label for="priority">Priority:</label>
+      <select id="priority" name="priority" required [(ngModel)]="userStoryData.priority" >
+        <option value="H">High</option>
+        <option value="M">Medium</option>
+        <option value="L">Low</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="createdOnDate">Created On:</label>
+      <input type="date" id="createdOnDate" name="createdOnDate" [value]="today"  [(ngModel)]="userStoryData.createdOnDate" required >
+    </div>
+    <div class="form-group">
+      <label for="doneOnDate">Done On:</label>
+      <input type="date" id="doneOnDate" name="doneOnDate" [(ngModel)]="userStoryData.doneOnDate" [min]="minDate" required>
+    </div>
+    <div class="form-group">
+      <label for="assignedToDeveloperId">Assigned To Developer:</label>
+      <input type="text" id="assignedToDeveloperId" name="assignedToDeveloperId" [(ngModel)]="userStoryData.assignedToDeveloperId" required [maxlength]="6">
+    </div>
+    <div class="form-group">
+      <label for="storyPoints">Story Points:</label>
+      <input type="number" id="storyPoints" name="storyPoints" required min="1" max="20" [(ngModel)]="userStoryData.storyPoints"> 
+    </div>
+    <div class="form-group">
+      <label for="status">Status:</label>
+      <select id="status" name="status" required [(ngModel)]="userStoryData.status">
+        <option value="New">New</option>
+        <option value="Planning">Planning</option>
+        <option value="Coding">Coding</option>
+        <option value="Testing">Testing</option>
+        <option value="Done">Done</option>
+      </select>
+    </div>
+    <button type="submit">Submit</button>
+  </form>
+  <router-outlet></router-outlet> 
+Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero ex, ipsam voluptatem, eum atque aspernatur ducimus labore perspiciatis saepe beatae quia obcaecati tenetur facere tempora exercitationem deleniti at. Laboriosam facilis error enim iste quam minima totam quos. Quos, laudantium voluptatem minus illo blanditiis doloribus mollitia tempore quia labore quae ad.

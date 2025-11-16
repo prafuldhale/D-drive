@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  
+</head>
+<body>
+  <div class="container">
+    <div class="flex-item" id="create-backlog">
+      <h2 (click)="navigateTo('create-product-backlog')">Create Product Backlog</h2>
+    </div>
+    <div class="flex-item" id="user-stories-list">
+      <h2 (click)="navigateTo('user-stories-list-component')">User Stories List</h2>
+    </div>
+    <div class="flex-item" id="user-story-report">
+      <h2 (click)="navigateTo('use-story-report-component')">Project Report</h2>
+    </div>
+  </div>
+  <router-outlet></router-outlet>
+</body>
+</html>
